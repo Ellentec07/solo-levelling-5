@@ -1,0 +1,75 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+
+body {
+  background-image: url(capa.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100vh;
+}
+
+ ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 150px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+}
+
+ a{
+   color: aliceblue;
+    text-decoration: none;
+}
+
+.zero a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.um a{
+    background-color: #0023bd;
+     border-radius: 25px 0px 25px 0px;
+    padding: 13px 35px;
+}
+
+.dois a{
+   background-color: #0023bd00;
+   border-radius: 10px;
+   padding: 5px 13px;
+   border: 1px solid;
+   flex-direction: column;
+   display: flex;
+}
+
+.tres a{
+     background-color: #0023bd00;
+   border-radius: 10px;
+   padding: 5px 13px;
+   border: 1px solid;
+      border-radius: 0px 25px 0px 25px;
+} 
+
+.quatro{
+    align-items: center;
+    
+}
+
+.paragrafo p{
+color: #ffffff;
+
+}
+
+.paragrafo h1{
+  color: #ffffff;
+}
+
